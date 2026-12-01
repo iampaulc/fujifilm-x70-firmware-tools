@@ -1,0 +1,30 @@
+{
+  "model": "X70",
+  "slug": "x70",
+  "processor": "Unknown",
+  "file": "FPUPDATE.DAT",
+  "version": "1.16",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "7dd5b358a66f38d1fc7dad899a77d35fe4e6ed0edd0ed1d04fbca512d5dc8fd6",
+  "streams": [
+    {
+      "file": "stream_00_0x16025c.bin",
+      "offsetHex": "0x16025c",
+      "wordBits": 32,
+      "baseHex": "0x8a0400",
+      "entryHex": "0x93e578",
+      "gzName": "stream_00_0x16025c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x32025c.bin",
+      "offsetHex": "0x32025c",
+      "wordBits": 32,
+      "baseHex": "0xf586a0",
+      "entryHex": "0x10c4714",
+      "gzName": "stream_01_0x32025c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
